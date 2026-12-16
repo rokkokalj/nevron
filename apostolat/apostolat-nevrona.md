@@ -12,17 +12,19 @@ Ta apostolat zavezuje vsakogar pri Nevronu: razvijalca, prodajnika, podporo, par
 
 **SRCE · HOSTFULNESS · ZAKAJ OBSTAJAMO**
 
-> Gostoljubje, prajezik Človečnosti.
+> Gostoljubje prebuja Človečnost.
+> Hospitality awakens Humanity.
 
 Gostoljubje ni storitev, ki jo prodajamo. Je način, kako Človek sreča Človeka.
 
 **MOŽGANI · NEVRON · KAKO SLUŽIMO**
 
-> Intelligence behind hospitality.
+> Inteligenca širi gostoljubje.
+> Intelligence expands hospitality.
 
 Tehnološka inteligenca, ki skupaj s Človeško gostoljubju omogoči, da se izrazi v vsaki točki stika.
 
-Srce brez možganov je toplo, a nemočno. Možgani brez srca so učinkoviti, a hladni. Zato apostolat sklene njuna koherenca.
+Srce brez možganov je toplo, a nemočno. Možgani brez srca so učinkoviti, a hladni. Zato apostolat sklene njuna koherenca. Pot gre v eno smer: inteligenca širi gostoljubje, gostoljubje prebuja Človečnost.
 
 ---
 
@@ -32,8 +34,8 @@ Hostfulness je prostor, kjer govorimo o tem, zakaj obstajamo. *Hostfulness, pogo
 
 Obliki slogana:
 
-- **Naslov:** Gostoljubje, prajezik Človečnosti.
-  Logotip podcasta, naslovnice, podpisi, kratke objave.
+- **Slogan:** Gostoljubje prebuja Človečnost.
+  Logotip podcasta, naslovnice, podpisi, kratke objave. Angleško: Hospitality awakens Humanity.
 - **Izjava:** Gostoljubje je prajezik Človečnosti.
   Odpiranje apostolata, govori, manifest, uvod v predstavitev.
 
@@ -132,10 +134,10 @@ Angleška različica, v načrtu:
 
 ## II · Možgani: Nevron
 
-Nevron je inteligenca, ki stoji za gostoljubjem in mu omogoča, da se izrazi. Slogan je v angleščini, ker govori globalnemu trgu: lastnikom in upraviteljem hotelov in ladij, pa tudi IT ter drugim ekipam in osebju.
+Nevron je inteligenca, ki stoji za gostoljubjem in mu širi prostor. Slogan govori globalnemu trgu: lastnikom in upraviteljem hotelov in ladij, pa tudi IT ter drugim ekipam in osebju. Angleška različica je glavna, slovenska je »Inteligenca širi gostoljubje«.
 
 - **Intelligence:** Je tehnološka. Nakazuje tehnologijo, podatke in umetno inteligenco, na katerih gradimo. Hkrati nosi tudi Človeško inteligenco, zato pomeni njuno simbiozo, v kateri tehnologija služi Človeku.
-- **behind:** Pove, kje stojimo: zadaj. Gost ne vidi Nevrona. Vidi gostitelja, ki ve, zmore in ima čas zanj. Dobra tehnologija je nevidna.
+- **expands:** Pove, kaj inteligenca naredi: razširi prostor. Osebju prevzame rutino, gostu odvzame stres potovanja, in gostoljubje dobi več prostora, da se izrazi. Nevron pri tem ostane zadaj. Gost ne vidi Nevrona. Vidi gostitelja, ki ve, zmore in ima čas zanj. Dobra tehnologija je nevidna.
 - **hospitality:** Panoga naših strank in vrednota iz Hostfulness. Pokrije hotele, resorte, križarke ter druge namestitvene objekte. Ker jo pogosto beremo kot industrijo, ne pozabimo na pridevnik hospitable, ki je bližje gostoljubju: biti gostoljuben. Nevron pomaga, da industrija ostane hospitable.
 
 ### Ime nosi mrežo
@@ -150,7 +152,7 @@ Nevron je živčna celica, ki sprejme signal in ga posreduje naprej. Taka je na�
 
 Ime nosi **mrežo**, slogan nosi **inteligenco**. Ne ponavljata se, dopolnjujeta se.
 
-*Nevron. Intelligence behind hospitality.*
+*Nevron. Intelligence expands hospitality.*
 
 ---
 
@@ -166,12 +168,27 @@ Možgani mu dajo glas v vsaki točki stika. Nevron obstaja, da utripata skupaj. 
 
 | | Srce: Hostfulness | Možgani: Nevron |
 |---|---|---|
-| Slogan | Gostoljubje, prajezik Človečnosti | Intelligence behind hospitality |
+| Slogan | Gostoljubje prebuja Človečnost | Intelligence expands hospitality |
 | Odgovori na | Zakaj obstajamo | Kako služimo |
 | Plast Človeka | Reptilski in limbični možgani: čustvo, zaupanje, pristnost | Korteks: razum, sodobni Človek, tehnologija |
 | Kaj da gostu | Občutek, da je dobrodošel | Izkušnjo brez trenja |
 | Kaj da gostitelju | Smisel in ponos | Znanje, čas in nadzor |
 | Nevarnost, če ostane sam | Lepe besede brez izvedbe | Tehnologija brez duše |
+
+### Pot: inteligenca, gostoljubje, Človečnost
+
+Intelligence expands hospitality. Hospitality awakens Humanity.
+Inteligenca širi gostoljubje. Gostoljubje prebuja Človečnost.
+
+Slogana nista dve ločeni sporočili, ampak en stavek v dveh korakih. Beremo ju od razuma k srcu. Gostoljubje je tečaj med njima: Nevronov slogan se z njim konča, slogan Hostfulness se z njim začne. Vsak ima tri besede, v angleščini in v slovenščini.
+
+**Inteligenca širi gostoljubje.** Tehnologija ni cilj. Njena naloga je, da razbremeni. Osebju prevzame rutino, ponavljajoča se opravila in iskanje podatkov. Gostu odvzame stres potovanja, čakanje in negotovost. Tako se sprostita čas in prostor. Ta prostor ne pripada tehnologiji, pripada gostoljubju. Inteligenca gostoljubja ne nadomesti in ga ne izvaja namesto Človeka. Širi mu prostor in stoji zadaj.
+
+**Gostoljubje prebuja Človečnost.** V sproščeni prostor gostitelj prinese toplino, empatijo in pozornost. Gost jih najprej začuti, šele nato razume, ker gostoljubje govori prajezik. V takem stiku se v gostitelju in v gostu prebudi Človek z veliko začetnico: dobronameren, pristen, odprt do drugega. Rečemo »prebuja«, ker Človečnosti ne ustvarimo. Že je v nas, gostoljubje jo le zbudi.
+
+**Zakaj ta vrstni red.** Pot gre samo v eno smer: od inteligence prek gostoljubja do Človečnosti. Če vrstni red obrnemo, postane tehnologija cilj in Človek sredstvo. Tega Nevron ne dela. Inteligenca je na začetku, ker je orodje. Človečnost je na koncu, ker je smisel.
+
+**Kako ga uporabljamo.** Pri strankah govorimo o prvem koraku: Nevron širi gostoljubje, ker osebju vrne čas za goste. V podcastu govorimo o drugem koraku: kako gostoljubje prebuja Človečnost. Kadar pripovedujemo celo zgodbo, uporabimo oba slogana skupaj ali krovno vrstico Intelligence. Hospitality. Humanity.
 
 ### Most med Človečnostjo in AI
 
@@ -207,9 +224,10 @@ Koherenca pomeni, da nobena naša odločitev ne služi samo enemu. Funkcija, ki 
 
 **Gostoljubje je prajezik Človečnosti. Nevron je inteligenca, ki stoji za njim.**
 
-- **Srce:** *Gostoljubje, prajezik Človečnosti.*
-- **Možgani:** *Intelligence behind hospitality.*
+- **Srce:** *Gostoljubje prebuja Človečnost.*
+- **Možgani:** *Intelligence expands hospitality.*
 - **Skupaj:** *Inteligenca ustvarja prostor za gostoljubje.*
+- **Pot:** *Intelligence. Hospitality. Humanity.*
 
 Vsakega sprejmemo kot najdragocenejšega gosta. Stojimo zadaj. Pospremimo do konca.
 
